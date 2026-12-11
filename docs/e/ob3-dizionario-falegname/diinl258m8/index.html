@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<!-- Creato 2026-12-11 · Pedido: producir ob3-dizionario-falegname (OB3 IT de Maestro delle Dime), clon del OB3 CZ (diccionario del carpintero) con columna CZ pasada a IT · Temas consultados: OUTPUTS/2026-12-02-embudo-mistr-pripravku-cz/ob3-slovnik, plantilla HU, BRIEF-IT.md, discrepancias.md HU -->
+
+<meta name="robots" content="noindex, nofollow">
+<title>Dizionario del Falegname — 150 Termini IT/EN/DE</title>
+<style>
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+
+/* ---- COVER ---- */
+.cover {
+  page-break-after: always;
+  background: #14181C;
+  width: 210mm;
+  height: 297mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30mm 25mm;
+}
+.cover-brand { font-size: 9pt; letter-spacing: .18em; text-transform: uppercase; color: #FFC21A; margin-bottom: 32pt; font-family: 'Courier New', monospace; }
+.cover-border { border: 2px solid #FFC21A; padding: 24pt 32pt; width: 100%; }
+.cover-title { font-size: 32pt; font-weight: 900; color: #FFC21A; letter-spacing: .05em; text-transform: uppercase; line-height: 1.1; margin: 0 0 12pt; }
+.cover-sub { font-size: 14pt; color: #A8B2BA; font-style: italic; margin: 0 0 20pt; }
+.cover-divider { width: 60pt; height: 2px; background: #FFC21A; margin: 20pt auto; }
+.cover-desc { font-size: 10pt; color: #A8B2BA; line-height: 1.6; }
+
+/* ---- INNER PAGES ---- */
+.page {
+  page-break-after: always;
+  width: 210mm;
+  min-height: 297mm;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.page-header {
+  background: #14181C;
+  color: #FFC21A;
+  padding: 8pt 14pt;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+.page-header-title { font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; font-family: 'Courier New', monospace; }
+.page-header-num { font-size: 8pt; font-family: 'Courier New', monospace; }
+.page-content { padding: 12pt 14pt; flex: 1; }
+.page-footer { text-align: center; font-size: 7.5pt; color: #7A838A; padding: 6pt 14pt 10pt; font-family: 'Courier New', monospace; border-top: 1px solid #E1D9C8; }
+
+/* ---- INTRO PAGE ---- */
+.intro-heading { font-size: 16pt; font-weight: 900; color: #14181C; margin: 0 0 14pt; }
+.intro-p { font-size: 10.5pt; line-height: 1.65; color: #4A5259; margin: 0 0 10pt; }
+.intro-box { background: #fff; border: 1px solid #E1D9C8; border-left: 4px solid #FFC21A; border-radius: 6pt; padding: 10pt 14pt; margin: 16pt 0; }
+.intro-box-title { font-size: 9pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #FFC21A; margin: 0 0 6pt; font-family: 'Courier New', monospace; }
+.cols-row { display: flex; gap: 10pt; margin-top: 8pt; }
+.col-badge { flex: 1; background: #14181C; color: #FFC21A; border-radius: 6pt; padding: 8pt 10pt; text-align: center; font-size: 9pt; font-weight: 700; letter-spacing: .08em; }
+
+/* ---- DICTIONARY TABLE ---- */
+.dict-table { width: 100%; border-collapse: collapse; }
+.dict-table thead tr { background: #1B2126; }
+.dict-table thead th { color: #FFC21A; font-size: 8pt; letter-spacing: .12em; text-transform: uppercase; padding: 7pt 8pt; text-align: left; font-family: 'Courier New', monospace; border-bottom: 2px solid #FFC21A; }
+.dict-table thead th:first-child { width: 7%; text-align: center; }
+.dict-table thead th:nth-child(2) { width: 31%; }
+.dict-table thead th:nth-child(3) { width: 31%; }
+.dict-table thead th:last-child { width: 31%; }
+.dict-table tbody tr:nth-child(odd)  { background: #F4EFE4; }
+.dict-table tbody tr:nth-child(even) { background: #fff; }
+.dict-table tbody td { padding: 9pt 8pt; border-bottom: 1px solid #E1D9C8; vertical-align: top; line-height: 1.35; }
+.dict-table tbody td:first-child { font-size: 8pt; color: #5B9BFF; font-family: 'Courier New', monospace; text-align: center; font-weight: 700; padding-top: 11pt; }
+.dict-table tbody td:nth-child(2) { font-weight: 700; font-size: 10.5pt; color: #16191C; }
+.dict-table tbody td:nth-child(3) { font-size: 10pt; color: #4A5259; }
+.dict-table tbody td:last-child { font-size: 10pt; color: #4A5259; font-style: italic; }
+
+/* ---- SECTION LABEL ---- */
+.section-label { font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; color: #5B9BFF; font-family: 'Courier New', monospace; font-weight: 700; margin: 0 0 8pt; border-bottom: 1px solid #E1D9C8; padding-bottom: 4pt; }
+
+/* ---- CLOSING PAGE ---- */
+.closing { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 50pt 30pt; flex: 1; }
+.closing-check { font-size: 48pt; margin-bottom: 16pt; }
+.closing-title { font-size: 20pt; font-weight: 900; color: #14181C; margin: 0 0 16pt; }
+.closing-p { font-size: 11pt; color: #4A5259; line-height: 1.65; max-width: 320pt; margin: 0 auto 10pt; }
+.closing-brand { margin-top: 28pt; font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: #FFC21A; font-family: 'Courier New', monospace; }
+</style>
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<div class="cover">
+  <div class="cover-brand">Maestro delle Dime · Manuale di riferimento</div>
+  <div class="cover-border">
+    <div class="cover-title">Dizionario<br>del Falegname</div>
+    <div class="cover-sub">150 Termini IT / EN / DE</div>
+    <div class="cover-divider"></div>
+    <div class="cover-desc">Termini di carpenteria e falegnameria in italiano, inglese e tedesco.<br>Per leggere forum in inglese e negozi online tedeschi.</div>
+  </div>
+</div>
+
+<!-- ============ INTRO ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">1</span>
+  </div>
+  <div class="page-content">
+    <div class="intro-heading">Come usare questo dizionario</div>
+    <p class="intro-p">Questo dizionario contiene 150 termini di carpenteria e falegnameria. Ogni termine è riportato in tre lingue: italiano, inglese e tedesco.</p>
+    <p class="intro-p">Trovi un termine inglese nella guida di un forum straniero o una parola tedesca in un negozio online di utensili? Cerca il termine italiano, guarda la seconda o la terza colonna — e sai cosa cercare.</p>
+    <div class="intro-box">
+      <div class="intro-box-title">Ordine delle colonne</div>
+      <div class="cols-row">
+        <div class="col-badge">ITALIANO</div>
+        <div class="col-badge">ENGLISH</div>
+        <div class="col-badge">DEUTSCH</div>
+      </div>
+    </div>
+    <p class="intro-p">I termini sono divisi in gruppi tematici: <strong>strumenti</strong>, <strong>dime (jigs)</strong>, <strong>giunti</strong>, <strong>materiali</strong>, <strong>lavorazioni</strong>, <strong>finitura</strong>, <strong>proprietà del legno</strong>, <strong>misurazione</strong>, <strong>sicurezza</strong> e <strong>termini di disegno</strong>.</p>
+    <p class="intro-p">I numeri dei termini (001–150) sono progressivi. I numeri di pagina sono nell'angolo in alto a destra di ogni pagina.</p>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- ============ DICTIONARY PAGES ============ -->
+
+<!-- Page 2 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">2</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Strumenti di base / Basic tools / Grundwerkzeuge</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>001</td><td>Sega a mano</td><td>Handsaw</td><td>Handsäge</td></tr>
+        <tr><td>002</td><td>Sega circolare a mano</td><td>Circular saw</td><td>Handkreissäge</td></tr>
+        <tr><td>003</td><td>Sega circolare da banco</td><td>Table saw</td><td>Tischkreissäge</td></tr>
+        <tr><td>004</td><td>Seghetto alternativo</td><td>Jigsaw</td><td>Stichsäge</td></tr>
+        <tr><td>005</td><td>Fresatrice verticale a mano</td><td>Router</td><td>Oberfräse</td></tr>
+        <tr><td>006</td><td>Trapano</td><td>Drill</td><td>Bohrmaschine</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 3 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">3</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Strumenti (continua) / Tools continued / Werkzeuge (Fortsetzung)</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>007</td><td>Trapano a colonna</td><td>Drill press</td><td>Säulenbohrmaschine</td></tr>
+        <tr><td>008</td><td>Scalpello</td><td>Chisel</td><td>Stemmeisen</td></tr>
+        <tr><td>009</td><td>Pialla a mano</td><td>Hand plane</td><td>Hobel</td></tr>
+        <tr><td>010</td><td>Raspa</td><td>Rasp</td><td>Raspel</td></tr>
+        <tr><td>011</td><td>Morsetto</td><td>Clamp</td><td>Zwinge</td></tr>
+        <tr><td>012</td><td>Troncatrice</td><td>Miter saw</td><td>Kapp- und Gehrungssäge</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 4 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">4</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Strumenti e misurazione / Tools &amp; measuring / Werkzeuge und Messen</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>013</td><td>Sega a nastro</td><td>Band saw</td><td>Bandsäge</td></tr>
+        <tr><td>014</td><td>Levigatrice</td><td>Sander</td><td>Schleifer</td></tr>
+        <tr><td>015</td><td>Calibro a corsoio</td><td>Vernier caliper</td><td>Messschieber</td></tr>
+        <tr><td>016</td><td>Squadra combinata</td><td>Combination square</td><td>Kombinationswinkel</td></tr>
+        <tr><td>017</td><td>Metro pieghevole</td><td>Folding rule</td><td>Gliedermaßstab</td></tr>
+        <tr><td>018</td><td>Falsa squadra</td><td>Bevel gauge</td><td>Schmiege</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 5 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">5</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Dime / Jigs &amp; fixtures / Vorrichtungen</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>019</td><td>Binario guida</td><td>Guide rail</td><td>Führungsschiene</td></tr>
+        <tr><td>020</td><td>Slitta per tagli trasversali</td><td>Crosscut sled</td><td>Querschnittschlitten</td></tr>
+        <tr><td>021</td><td>Fermo di lunghezza</td><td>Stop block</td><td>Längenanschlag</td></tr>
+        <tr><td>022</td><td>Dima per tasselli</td><td>Doweling jig</td><td>Dübellehre</td></tr>
+        <tr><td>023</td><td>Tavolo per fresatrice</td><td>Router table</td><td>Frästisch</td></tr>
+        <tr><td>024</td><td>Morsetto a cuneo</td><td>Wedge clamp</td><td>Keilklemme</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 6 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">6</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Dime (continua) / Jigs continued / Vorrichtungen (Fortsetzung)</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>025</td><td>Levigatrice a tamburo</td><td>Drum sander</td><td>Trommelschleifer</td></tr>
+        <tr><td>026</td><td>Dima per cerchi</td><td>Circle jig</td><td>Kreisfräs-Vorrichtung</td></tr>
+        <tr><td>027</td><td>Dima per giunti a pettine</td><td>Box joint jig</td><td>Fingerzinken-Vorrichtung</td></tr>
+        <tr><td>028</td><td>Dima per spianatura con la fresatrice</td><td>Flattening jig</td><td>Planfräs-Vorrichtung</td></tr>
+        <tr><td>029</td><td>Dima per foratura obliqua (pocket hole)</td><td>Pocket hole jig</td><td>Taschenloch-Vorrichtung</td></tr>
+        <tr><td>030</td><td>Dima per giunti a coda di rondine</td><td>Dovetail template</td><td>Schwalbenschwanz-Schablone</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 7 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">7</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Giunti / Wood joints / Holzverbindungen</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>031</td><td>Giunto a tasselli</td><td>Dowel joint</td><td>Dübelverbindung</td></tr>
+        <tr><td>032</td><td>Giunto a pettine</td><td>Box joint</td><td>Fingerzinkenverbindung</td></tr>
+        <tr><td>033</td><td>Giunto a coda di rondine</td><td>Dovetail joint</td><td>Schwalbenschwanzverbindung</td></tr>
+        <tr><td>034</td><td>Giunto di testa</td><td>Butt joint</td><td>Stumpfstoß</td></tr>
+        <tr><td>035</td><td>Giunto a foro cieco inclinato</td><td>Pocket hole joint</td><td>Taschenlochverbindung</td></tr>
+        <tr><td>036</td><td>Giunto a lamella</td><td>Biscuit joint</td><td>Lamellenverbindung</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 8 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">8</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Giunti e materiali / Joints &amp; materials / Verbindungen und Materialien</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>037</td><td>Incastro maschio e femmina</td><td>Tongue and groove</td><td>Nut und Feder</td></tr>
+        <tr><td>038</td><td>Tenone e mortasa</td><td>Tenon and mortise</td><td>Zapfen und Zapfenloch</td></tr>
+        <tr><td>039</td><td>Giunto a mezzo legno</td><td>Lap joint</td><td>Überblattung</td></tr>
+        <tr><td>040</td><td>Giunto d'angolo</td><td>Corner joint</td><td>Eckverbindung</td></tr>
+        <tr><td>041</td><td>Compensato</td><td>Plywood</td><td>Sperrholz</td></tr>
+        <tr><td>042</td><td>Pannello MDF</td><td>MDF board</td><td>MDF-Platte</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 9 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">9</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Materiali — essenze / Wood species / Holzarten</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>043</td><td>Legno massello</td><td>Solid wood</td><td>Massivholz</td></tr>
+        <tr><td>044</td><td>Rovere</td><td>Oak</td><td>Eiche</td></tr>
+        <tr><td>045</td><td>Faggio</td><td>Beech</td><td>Buche</td></tr>
+        <tr><td>046</td><td>Pino</td><td>Pine</td><td>Kiefer</td></tr>
+        <tr><td>047</td><td>Abete rosso</td><td>Spruce</td><td>Fichte</td></tr>
+        <tr><td>048</td><td>Frassino</td><td>Ash</td><td>Esche</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 10 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">10</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Materiali e fissaggi / Materials &amp; fasteners / Materialien und Verbindungselemente</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>049</td><td>Ciliegio</td><td>Cherry</td><td>Kirsche</td></tr>
+        <tr><td>050</td><td>Noce</td><td>Walnut</td><td>Walnuss</td></tr>
+        <tr><td>051</td><td>Chiodo</td><td>Nail</td><td>Nagel</td></tr>
+        <tr><td>052</td><td>Vite</td><td>Screw</td><td>Schraube</td></tr>
+        <tr><td>053</td><td>Tassello</td><td>Dowel</td><td>Dübel</td></tr>
+        <tr><td>054</td><td>Ferramenta (minuteria metallica)</td><td>Hardware fittings</td><td>Beschläge</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 11 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">11</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Misure e disegni / Dimensions &amp; drawings / Maße und Zeichnungen</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>055</td><td>Lunghezza</td><td>Length</td><td>Länge</td></tr>
+        <tr><td>056</td><td>Larghezza</td><td>Width</td><td>Breite</td></tr>
+        <tr><td>057</td><td>Altezza</td><td>Height</td><td>Höhe</td></tr>
+        <tr><td>058</td><td>Spessore</td><td>Thickness</td><td>Stärke</td></tr>
+        <tr><td>059</td><td>Diametro</td><td>Diameter</td><td>Durchmesser</td></tr>
+        <tr><td>060</td><td>Tolleranza</td><td>Tolerance</td><td>Toleranz</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 12 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">12</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Misure e tagli / Dimensions &amp; cuts / Maße und Schnitte</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>061</td><td>Parallelismo</td><td>Parallelism</td><td>Parallelität</td></tr>
+        <tr><td>062</td><td>Taglio trasversale</td><td>Crosscut</td><td>Querschnitt</td></tr>
+        <tr><td>063</td><td>Taglio longitudinale</td><td>Rip cut</td><td>Längsschnitt</td></tr>
+        <tr><td>064</td><td>Taglio a 45°</td><td>Miter cut</td><td>Gehrungsschnitt</td></tr>
+        <tr><td>065</td><td>Taglio rastremato</td><td>Taper cut</td><td>Verjüngungsschnitt</td></tr>
+        <tr><td>066</td><td>Taglio a raggio</td><td>Radius cut</td><td>Radiusschnitt</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 13 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">13</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Lavorazioni / Woodworking operations / Holzbearbeitungsvorgänge</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>067</td><td>Piallatura</td><td>Planing</td><td>Hobeln</td></tr>
+        <tr><td>068</td><td>Fresatura</td><td>Routing</td><td>Fräsen</td></tr>
+        <tr><td>069</td><td>Levigatura</td><td>Sanding</td><td>Schleifen</td></tr>
+        <tr><td>070</td><td>Foratura</td><td>Drilling</td><td>Bohren</td></tr>
+        <tr><td>071</td><td>Incollaggio</td><td>Gluing</td><td>Leimen</td></tr>
+        <tr><td>072</td><td>Serraggio con i morsetti</td><td>Clamping</td><td>Einspannen</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 14 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">14</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Finitura / Surface treatment / Oberflächenbehandlung</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>073</td><td>Verniciatura</td><td>Varnishing</td><td>Lackieren</td></tr>
+        <tr><td>074</td><td>Oliatura</td><td>Oiling</td><td>Einölen</td></tr>
+        <tr><td>075</td><td>Impregnante</td><td>Wood stain</td><td>Lasur</td></tr>
+        <tr><td>076</td><td>Mano di fondo</td><td>Primer</td><td>Grundierung</td></tr>
+        <tr><td>077</td><td>Carta abrasiva</td><td>Sandpaper</td><td>Schleifpapier</td></tr>
+        <tr><td>078</td><td>Grana</td><td>Grit</td><td>Körnung</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 15 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">15</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Finitura (continua) / Surface treatment continued / Oberflächenbehandlung (Fortsetzung)</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>079</td><td>Levigatura intermedia</td><td>Intermediate sanding</td><td>Zwischenschliff</td></tr>
+        <tr><td>080</td><td>Cera</td><td>Wax</td><td>Wachs</td></tr>
+        <tr><td>081</td><td>Olio duro (olio-cera)</td><td>Hard oil</td><td>Hartwachs-Öl</td></tr>
+        <tr><td>082</td><td>Vernice con bolle</td><td>Bubbled varnish</td><td>Lackblasen</td></tr>
+        <tr><td>083</td><td>Vernice screpolata</td><td>Cracked varnish</td><td>Lackrisse</td></tr>
+        <tr><td>084</td><td>Superficie porosa</td><td>Porous surface</td><td>Poröse Oberfläche</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 16 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">16</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Proprietà del legno / Wood properties / Holzeigenschaften</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>085</td><td>Umidità</td><td>Moisture</td><td>Feuchtigkeit</td></tr>
+        <tr><td>086</td><td>Ritiro</td><td>Shrinkage</td><td>Schwindung</td></tr>
+        <tr><td>087</td><td>Rigonfiamento</td><td>Swelling</td><td>Quellung</td></tr>
+        <tr><td>088</td><td>Durezza</td><td>Hardness</td><td>Härte</td></tr>
+        <tr><td>089</td><td>Essiccato all'aria</td><td>Air-dried</td><td>Luftgetrocknet</td></tr>
+        <tr><td>090</td><td>Essiccato in forno</td><td>Kiln-dried</td><td>Kammergetrocknet</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 17 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">17</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Difetti e parti della tavola / Wood defects &amp; board parts / Holzfehler und Plattenteile</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>091</td><td>Nodo</td><td>Knot</td><td>Ast</td></tr>
+        <tr><td>092</td><td>Crepa</td><td>Crack</td><td>Riss</td></tr>
+        <tr><td>093</td><td>Arcuatura</td><td>Bow</td><td>Längskrümmung</td></tr>
+        <tr><td>094</td><td>Faccia (superficie superiore)</td><td>Face</td><td>Sichtfläche</td></tr>
+        <tr><td>095</td><td>Retro (superficie inferiore)</td><td>Back</td><td>Rückseite</td></tr>
+        <tr><td>096</td><td>Venatura del legno</td><td>Wood grain</td><td>Faserrichtung</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 18 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">18</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Parti della tavola e posizionamento / Board parts &amp; positioning / Plattenteile und Positionierung</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>097</td><td>Bordo</td><td>Edge</td><td>Kante</td></tr>
+        <tr><td>098</td><td>Testa (superficie di testa)</td><td>End grain</td><td>Stirnholz</td></tr>
+        <tr><td>099</td><td>Riscontro (guida laterale)</td><td>Fence</td><td>Anschlag</td></tr>
+        <tr><td>100</td><td>Fermo</td><td>Stop</td><td>Stopper</td></tr>
+        <tr><td>101</td><td>Scanalatura di guida (guida a T)</td><td>Guide groove / T-track</td><td>Führungsnut</td></tr>
+        <tr><td>102</td><td>Guida parallela</td><td>Parallel fence</td><td>Parallelanschlag</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 19 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">19</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Elementi di serraggio / Clamps &amp; vises / Spannmittel</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>103</td><td>Morsetto a G</td><td>G-clamp</td><td>G-Zwinge</td></tr>
+        <tr><td>104</td><td>Morsetto rapido</td><td>Quick clamp</td><td>Schnellspannzwinge</td></tr>
+        <tr><td>105</td><td>Morsetto ad angolo</td><td>Corner clamp</td><td>Eckzwinge</td></tr>
+        <tr><td>106</td><td>Morsetto a cinghia</td><td>Band clamp</td><td>Bandspanner</td></tr>
+        <tr><td>107</td><td>Morsa</td><td>Vise</td><td>Schraubstock</td></tr>
+        <tr><td>108</td><td>Supporto in uscita</td><td>Outfeed support</td><td>Auslaufunterstützung</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 20 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">20</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Officina / Workshop / Werkstatt</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>109</td><td>Banco da lavoro</td><td>Workbench</td><td>Werkbank</td></tr>
+        <tr><td>110</td><td>Aspirazione</td><td>Dust extraction</td><td>Absaugung</td></tr>
+        <tr><td>111</td><td>Supporto a parete (pannello forato)</td><td>Wall mount / pegboard</td><td>Wandhalterung</td></tr>
+        <tr><td>112</td><td>Rastrelliera portautensili</td><td>Tool rack</td><td>Werkzeuggestell</td></tr>
+        <tr><td>113</td><td>Alimentazione ad aria compressa</td><td>Air supply</td><td>Druckluftversorgung</td></tr>
+        <tr><td>114</td><td>Lampada da officina</td><td>Workshop light</td><td>Werkstattleuchte</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 21 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">21</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Misurazione e tracciatura / Measuring &amp; marking / Messen und Anreißen</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>115</td><td>Linea di riferimento</td><td>Reference line</td><td>Bezugslinie</td></tr>
+        <tr><td>116</td><td>Comparatore (a quadrante)</td><td>Dial gauge</td><td>Messuhr</td></tr>
+        <tr><td>117</td><td>Squadra di precisione</td><td>Precision square</td><td>Präzisionswinkel</td></tr>
+        <tr><td>118</td><td>Livella a bolla</td><td>Spirit level</td><td>Wasserwaage</td></tr>
+        <tr><td>119</td><td>Coltello da tracciatura</td><td>Marking knife</td><td>Anreißmesser</td></tr>
+        <tr><td>120</td><td>Compasso</td><td>Compass</td><td>Zirkel</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 22 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">22</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Sicurezza / Safety / Sicherheit</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>121</td><td>Contraccolpo</td><td>Kickback</td><td>Rückschlag</td></tr>
+        <tr><td>122</td><td>Occhiali di protezione</td><td>Safety glasses</td><td>Schutzbrille</td></tr>
+        <tr><td>123</td><td>Cuffie antirumore</td><td>Ear protection</td><td>Gehörschutz</td></tr>
+        <tr><td>124</td><td>Respiratore (mascherina antipolvere)</td><td>Respirator / dust mask</td><td>Atemschutzmaske</td></tr>
+        <tr><td>125</td><td>Carter di protezione</td><td>Guard / blade cover</td><td>Schutzabdeckung</td></tr>
+        <tr><td>126</td><td>Staccare la spina</td><td>Unplug / disconnect power</td><td>Stecker ziehen</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 23 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">23</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Elementi avanzati / Advanced features / Fortgeschrittene Elemente</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>127</td><td>Cava a coda di rondine</td><td>Dovetail slot</td><td>Schwalbenschwanznut</td></tr>
+        <tr><td>128</td><td>Svasatura</td><td>Countersink</td><td>Senkung</td></tr>
+        <tr><td>129</td><td>Smusso</td><td>Chamfer</td><td>Fase</td></tr>
+        <tr><td>130</td><td>Arrotondamento</td><td>Roundover</td><td>Verrundung</td></tr>
+        <tr><td>131</td><td>Scanalatura</td><td>Groove</td><td>Nut</td></tr>
+        <tr><td>132</td><td>Battuta</td><td>Rabbet</td><td>Falz</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 24 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">24</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Profili e dettagli / Profiles &amp; details / Profile und Details</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>133</td><td>Profilo</td><td>Profile</td><td>Profil</td></tr>
+        <tr><td>134</td><td>Sporgenza</td><td>Overhang</td><td>Überstand</td></tr>
+        <tr><td>135</td><td>Fessura</td><td>Gap</td><td>Spalt</td></tr>
+        <tr><td>136</td><td>Fuga</td><td>Seam</td><td>Fuge</td></tr>
+        <tr><td>137</td><td>Gioco</td><td>Clearance</td><td>Spielraum</td></tr>
+        <tr><td>138</td><td>Taglio curvo</td><td>Curved cut</td><td>Kurvenschnitt</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 25 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">25</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Termini di disegno / Drawing terms / Zeichnungsbegriffe</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>139</td><td>Distinta di taglio</td><td>Cut list</td><td>Zuschnittliste</td></tr>
+        <tr><td>140</td><td>Disegno quotato</td><td>Dimensional drawing</td><td>Maßzeichnung</td></tr>
+        <tr><td>141</td><td>Sagoma a grandezza naturale (scala 1:1)</td><td>Full-scale template</td><td>Maßstab 1:1</td></tr>
+        <tr><td>142</td><td>Vista dall'alto</td><td>Top view</td><td>Draufsicht</td></tr>
+        <tr><td>143</td><td>Vista laterale</td><td>Side view</td><td>Seitenansicht</td></tr>
+        <tr><td>144</td><td>Vista frontale</td><td>Front view</td><td>Vorderansicht</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- Page 26 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">26</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Montaggio e conclusione / Assembly &amp; final / Montage und Abschluss</div>
+    <table class="dict-table">
+      <thead><tr><th>#</th><th>Italiano</th><th>English</th><th>Deutsch</th></tr></thead>
+      <tbody>
+        <tr><td>145</td><td>Premontaggio</td><td>Pre-assembly</td><td>Vormontage</td></tr>
+        <tr><td>146</td><td>Allineare</td><td>To align</td><td>Ausrichten</td></tr>
+        <tr><td>147</td><td>Serrare</td><td>To tighten</td><td>Festziehen</td></tr>
+        <tr><td>148</td><td>Struttura a telaio</td><td>Frame construction</td><td>Rahmenbau</td></tr>
+        <tr><td>149</td><td>Colla impermeabile</td><td>Waterproof glue</td><td>Wasserfester Leim</td></tr>
+        <tr><td>150</td><td>Dima trasparente</td><td>Clear template</td><td>Transparente Schablone</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+<!-- ============ CLOSING PAGE ============ -->
+<div class="page" style="page-break-after:avoid;">
+  <div class="page-header">
+    <span class="page-header-title">Dizionario del Falegname · 150 Termini IT/EN/DE</span>
+    <span class="page-header-num">27</span>
+  </div>
+  <div class="page-content closing">
+    <div class="closing-check">✓</div>
+    <div class="closing-title">Ora hai il quadro — adesso costruisci.</div>
+    <p class="closing-p">Questo dizionario è il tuo traduttore in officina. Quando trovi un termine inglese o tedesco in una guida o in un negozio online, ora hai subito la risposta.</p>
+    <p class="closing-p">I progetti di Maestro delle Dime sono pronti. Ti basta aprire, scegliere una dima e iniziare.</p>
+    <div class="closing-brand">Maestro delle Dime · 80 Progetti per Dime da Officina</div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Dizionario del Falegname · 150 Termini IT/EN/DE</div>
+</div>
+
+</body>
+</html>

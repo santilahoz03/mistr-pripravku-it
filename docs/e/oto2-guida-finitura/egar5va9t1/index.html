@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Guida alla Finitura del Legno</title>
+<style>
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+
+.cover { page-break-after: always; background: #14181C; width: 210mm; height: 297mm; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 30mm 25mm; }
+.cover-brand { font-size: 9pt; letter-spacing: .18em; text-transform: uppercase; color: #FFC21A; margin-bottom: 32pt; font-family: 'Courier New', monospace; }
+.cover-border { border: 2px solid #FFC21A; padding: 24pt 32pt; width: 100%; }
+.cover-title { font-size: 26pt; font-weight: 900; color: #FFC21A; letter-spacing: .04em; text-transform: uppercase; line-height: 1.1; margin: 0 0 12pt; }
+.cover-sub { font-size: 12pt; color: #A8B2BA; font-style: italic; margin: 0 0 20pt; }
+.cover-divider { width: 60pt; height: 2px; background: #FFC21A; margin: 20pt auto; }
+.cover-desc { font-size: 10pt; color: #A8B2BA; line-height: 1.6; }
+
+.page { page-break-after: always; width: 210mm; min-height: 297mm; padding: 0; display: flex; flex-direction: column; }
+.page-last { page-break-after: avoid; }
+.page-header { background: #14181C; color: #FFC21A; padding: 8pt 14pt; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0; }
+.page-header-title { font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; font-family: 'Courier New', monospace; }
+.page-header-num { font-size: 8pt; font-family: 'Courier New', monospace; }
+.page-content { padding: 14pt 16pt; flex: 1; }
+.page-footer { text-align: center; font-size: 7.5pt; color: #7A838A; padding: 6pt 14pt 10pt; font-family: 'Courier New', monospace; border-top: 1px solid #E1D9C8; }
+
+h1 { font-size: 16pt; font-weight: 900; color: #14181C; margin: 0 0 12pt; }
+h2 { font-size: 13pt; font-weight: 700; color: #14181C; margin: 14pt 0 8pt; border-left: 4px solid #FFC21A; padding-left: 8pt; }
+h3 { font-size: 11pt; font-weight: 700; color: #14181C; margin: 10pt 0 5pt; }
+p { font-size: 10.5pt; line-height: 1.65; color: #333A42; margin: 0 0 8pt; }
+ul { margin: 0 0 10pt 0; padding-left: 18pt; }
+ul li { font-size: 10.5pt; line-height: 1.6; color: #333A42; margin-bottom: 4pt; }
+
+.info-box { background: #fff; border: 1px solid #E1D9C8; border-left: 4px solid #FFC21A; border-radius: 6pt; padding: 10pt 14pt; margin: 10pt 0; }
+.info-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #FFC21A; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+.info-box p, .info-box ul { margin: 0; font-size: 10pt; }
+
+.tip-box { background: #EBF4FF; border: 1px solid #BDD8F5; border-left: 4px solid #5B9BFF; border-radius: 6pt; padding: 10pt 14pt; margin: 10pt 0; }
+.tip-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #5B9BFF; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+.tip-box p { margin: 0; font-size: 10pt; }
+
+.warn-box { background: #FFF8E7; border: 1px solid #FFDC80; border-left: 4px solid #FFC21A; border-radius: 6pt; padding: 10pt 14pt; margin: 10pt 0; }
+.warn-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #8A6900; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+.warn-box p { margin: 0; font-size: 10pt; }
+
+.method-card { background: #fff; border: 1px solid #E1D9C8; border-radius: 8pt; padding: 12pt 14pt; margin: 8pt 0; }
+.method-name { font-size: 13pt; font-weight: 700; color: #14181C; margin: 0 0 2pt; }
+.method-tags { display: flex; gap: 5pt; flex-wrap: wrap; margin: 4pt 0 8pt; }
+.tag { font-size: 7.5pt; padding: 2pt 6pt; border-radius: 3pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.tag-easy { background: #D4F7E0; color: #0A6B2E; }
+.tag-mid { background: #FFF3CD; color: #8A6900; }
+.tag-hard { background: #FDECEA; color: #9B2020; }
+.tag-indoor { background: #E8EFF5; color: #2C4A66; }
+.tag-outdoor { background: #E8F5E9; color: #2E7D32; }
+.tag-fast { background: #F0E8FF; color: #5B2D8A; }
+
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 0 0 10pt; }
+.steps li { counter-increment: step; padding: 7pt 10pt 7pt 38pt; position: relative; border-bottom: 1px solid #E1D9C8; font-size: 10.5pt; line-height: 1.6; color: #333A42; }
+.steps li:last-child { border-bottom: none; }
+.steps li::before { content: counter(step); position: absolute; left: 10pt; top: 7pt; background: #FFC21A; color: #14181C; font-size: 9pt; font-weight: 900; width: 20pt; height: 20pt; border-radius: 50%; text-align: center; line-height: 20pt; }
+
+.grit-row { display: flex; align-items: center; gap: 8pt; padding: 5pt 0; border-bottom: 1px solid #E1D9C8; }
+.grit-num { font-size: 11pt; font-weight: 700; color: #5B9BFF; width: 50pt; }
+.grit-desc { font-size: 10pt; color: #4A5259; flex: 1; }
+
+.closing { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 50pt 30pt; flex: 1; }
+.closing-check { font-size: 48pt; margin-bottom: 16pt; }
+.closing-title { font-size: 20pt; font-weight: 900; color: #14181C; margin: 0 0 16pt; }
+.closing-p { font-size: 11pt; color: #4A5259; line-height: 1.65; max-width: 320pt; margin: 0 auto 10pt; }
+.closing-brand { margin-top: 28pt; font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: #FFC21A; font-family: 'Courier New', monospace; }
+
+.section-label { font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; color: #5B9BFF; font-family: 'Courier New', monospace; font-weight: 700; margin: 0 0 8pt; border-bottom: 1px solid #E1D9C8; padding-bottom: 4pt; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-brand">Maestro delle Dime · Guida alla Finitura</div>
+  <div class="cover-border">
+    <div class="cover-title">Guida<br>alla finitura<br>del legno</div>
+    <div class="cover-sub">Dal legno grezzo alla superficie perfetta</div>
+    <div class="cover-divider"></div>
+    <div class="cover-desc">Carteggiatura, tinte, oli, vernici, cera — passo dopo passo.<br>Una guida pratica per l'officina di casa.</div>
+  </div>
+</div>
+
+<!-- PAGE 1: INTRODUZIONE -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Guida alla Finitura</span><span class="page-header-num">1</span></div>
+  <div class="page-content">
+    <h1>La finitura non è solo estetica</h1>
+    <p>Il legno senza finitura assorbe umidità, si macchia, si ritira e si crepa. Una finitura corretta protegge tutto il progetto e ne allunga la vita di anni o di decenni.</p>
+    <p>Questa guida ti accompagna dalla prima carta abrasiva fino alla superficie finale, lucida o opaca, e ti aiuta a scegliere l'approccio giusto per ogni tipo di progetto.</p>
+    <div class="info-box">
+      <div class="info-box-title">Cosa contiene questa guida</div>
+      <ul>
+        <li>Carteggiatura passo dopo passo (grana, tecnica, errori)</li>
+        <li>Panoramica delle finiture: oli, vernici, cera, impregnanti</li>
+        <li>Come scegliere la finitura giusta per ogni progetto</li>
+        <li>Applicazione: le tecniche per ogni metodo</li>
+        <li>Carteggiatura intermedia e finitura a più strati</li>
+        <li>Errori frequenti e come correggerli</li>
+        <li>Sicurezza nell'uso dei prodotti chimici</li>
+      </ul>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alla Finitura</div>
+</div>
+
+<!-- PAGE 2: CARTEGGIATURA — GRANA -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Guida alla Finitura · Carteggiatura</span><span class="page-header-num">2</span></div>
+  <div class="page-content">
+    <h1>Carteggiatura — la base di tutto</h1>
+    <p>Senza una carteggiatura corretta non nasce una buona superficie. Vernice o olio mettono in risalto ogni graffio e ogni irregolarità: non le nascondono.</p>
+    <h2>Scala delle grane</h2>
+    <div class="grit-row"><span class="grit-num">P60–P80</span><span class="grit-desc">Grossa — toglie materiale, livella le irregolarità, corregge gli errori. Lascia sempre segni visibili.</span></div>
+    <div class="grit-row"><span class="grit-num">P100–P120</span><span class="grit-desc">Media — punto di partenza standard per i pezzi già lavorati. Elimina i segni della grana grossa.</span></div>
+    <div class="grit-row"><span class="grit-num">P150</span><span class="grit-desc">Fine — chiusura standard per oli e impregnanti. Superficie liscia, senza righe visibili.</span></div>
+    <div class="grit-row"><span class="grit-num">P180</span><span class="grit-desc">Molto fine — per vernici e per essenze con venatura marcata (noce, ciliegio).</span></div>
+    <div class="grit-row"><span class="grit-num">P220–P240</span><span class="grit-desc">Ultra fine — carteggiatura intermedia tra gli strati di vernice o di olio-cera.</span></div>
+    <div class="grit-row" style="border:none;"><span class="grit-num">P320+</span><span class="grit-desc">Lucidatura — finitura finale delle vernici. Di norma non si usa per gli oli.</span></div>
+    <div class="tip-box">
+      <div class="tip-box-title">Regola base</div>
+      <p>Non saltare mai più di un grado di grana (P80 → P120 → P180). Passare da P80 a P180 non funziona: le righe profonde della P80 non spariscono: le nascondi soltanto, e la vernice poi le fa risaltare.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alla Finitura</div>
+</div>
+
+<!-- PAGE 3: TECNICA DI CARTEGGIATURA -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Guida alla Finitura · Tecnica di carteggiatura</span><span class="page-header-num">3</span></div>
+  <div class="page-content">
+    <h1>Tecnica di carteggiatura</h1>
+    <h2>Carteggiatura a mano</h2>
+    <p>Carteggia sempre nel senso della fibra del legno. Solo con P80–P100 puoi carteggiare di traverso alla fibra per livellare in fretta; poi passa subito al senso della fibra. Usa un tampone: un pezzo di sughero o di plastica sotto la carta abrasiva evita che le dita premano in modo irregolare.</p>
+    <h2>Levigatrice orbitale (ROS)</h2>
+    <p>La scelta migliore per le superfici grandi. La levigatrice evita da sola i segni circolari: muovila lentamente sulla superficie, senza premere. Più lento è il movimento, migliore è il risultato. Termina sempre a mano con P150 o P180, nel senso della fibra.</p>
+    <div class="info-box">
+      <div class="info-box-title">Procedura passo dopo passo</div>
+      <ol style="margin:0;padding-left:16pt;font-size:10pt;line-height:1.7;">
+        <li>Parti con P100 o P120 (per il legno nuovo, appena lavorato)</li>
+        <li>Passa a P150 nel senso della fibra</li>
+        <li>Pulisci con un panno (togli la polvere)</li>
+        <li>Inumidisci con una spugna: il legno si "gonfia" (le fibre si sollevano)</li>
+        <li>A legno asciutto, passa leggermente la P180 nel senso della fibra</li>
+        <li>Pulisci con un panno pulito o con aria compressa</li>
+        <li>Applica il primo strato di finitura</li>
+      </ol>
+    </div>
+    <div class="warn-box">
+      <div class="warn-box-title">Attenzione — il legno che si gonfia</div>
+      <p>Dopo averlo inumidito con la spugna, il legno deve asciugare COMPLETAMENTE (almeno 1 ora) prima di applicare la finitura. Legno umido sotto la vernice = problemi garantiti.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alla Finitura</div>
+</div>
+
+<!-- PAGE 4: OLI -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Guida alla Finitura · Oli</span><span class="page-header-num">4</span></div>
+  <div class="page-content">
+    <h1>Finiture a olio</h1>
+    <div class="method-card">
+      <div class="method-name">Olio di lino (crudo e cotto)</div>
+      <div class="method-tags"><span class="tag tag-easy">Facile</span><span class="tag tag-indoor">Interni</span></div>
+      <p>La soluzione più naturale. Penetra in profondità nel legno e mette in risalto la venatura naturale. L'olio crudo asciuga molto lentamente (giorni). Quello cotto asciuga entro 24 ore. Risultato: aspetto opaco e naturale.</p>
+      <p><strong>Applicazione:</strong> stendi con un panno o con un pennello, lascia assorbire per 15–20 minuti, togli l'eccesso. Ripeti 3–5 volte, rispettando i tempi di asciugatura tra gli strati.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Olio-cera duro (Osmo, Rubio, Bona)</div>
+      <div class="method-tags"><span class="tag tag-mid">Medio</span><span class="tag tag-indoor">Interni</span></div>
+      <p>Unisce la penetrazione dell'olio alla protezione della cera. Resiste all'acqua e alle macchie, si ripara facilmente. Lo standard per pavimenti e mobili. Costoso, ma dura anni.</p>
+      <p><strong>Applicazione:</strong> strato sottile con un panno, nel senso della fibra, togli l'eccesso entro 30 minuti. Dopo 24 ore un secondo strato o una carteggiatura intermedia con P220.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Olio di teak e oli per esterni</div>
+      <div class="method-tags"><span class="tag tag-easy">Facile</span><span class="tag tag-outdoor">Esterni</span></div>
+      <p>Formulati apposta per l'uso all'aperto — terrazze, mobili da giardino. Contengono filtri UV. Si applicano facilmente, ma vanno rinnovati ogni anno.</p>
+    </div>
+    <div class="warn-box">
+      <div class="warn-box-title">Sicurezza — i panni con l'olio</div>
+      <p>I panni imbevuti d'olio possono incendiarsi per autocombustione! Dopo l'uso stendili su una superficie piana oppure mettili in un contenitore con acqua. Non conservarli mai appallottolati in un contenitore chiuso.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alla Finitura</div>
+</div>
+
+<!-- PAGE 5: VERNICI -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Guida alla Finitura · Vernici</span><span class="page-header-num">5</span></div>
+  <div class="page-content">
+    <h1>Vernici e finiture trasparenti</h1>
+    <div class="method-card">
+      <div class="method-name">Vernice all'acqua (acrilica)</div>
+      <div class="method-tags"><span class="tag tag-easy">Facile</span><span class="tag tag-fast">Asciugatura rapida</span><span class="tag tag-indoor">Interni</span></div>
+      <p>Asciugatura rapida (1–2 ore), poco odore, facile da pulire. Non dà una lucentezza profonda come le vernici classiche. Ideale per i principianti e per i mobili da interno.</p>
+      <p><strong>Applicazione:</strong> con pennello o rullo. Carteggiatura intermedia (P220) dopo ogni strato. Almeno 3 strati per una superficie resistente.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Vernice poliuretanica (PU)</div>
+      <div class="method-tags"><span class="tag tag-mid">Medio</span><span class="tag tag-indoor">Interni</span><span class="tag tag-outdoor">Esterni</span></div>
+      <p>Lo strato di finitura più resistente. Duro, resistente agli agenti chimici, di lunga durata. Odore forte, asciugatura più lunga (4–8 ore), serve ventilare. Per pavimenti, piani cucina, piani di lavoro.</p>
+      <p><strong>Applicazione:</strong> pennello o pistola a spruzzo. Carteggiatura intermedia P220 dopo ogni strato. Almeno 2–3 strati.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Gommalacca (lucidatura a tampone)</div>
+      <div class="method-tags"><span class="tag tag-hard">Difficile</span><span class="tag tag-indoor">Solo interni</span></div>
+      <p>Resina naturale. Bella lucentezza in profondità, ma sensibile ad acqua e alcol. Per pezzi decorativi e restauri. Si applica con un apposito tampone, con movimenti circolari.</p>
+    </div>
+    <div class="tip-box">
+      <div class="tip-box-title">Pennello o pistola a spruzzo?</div>
+      <p>Per l'officina di casa: un buon pennello sintetico basta per il 90 % dei lavori. La pistola a spruzzo dà un risultato più uniforme, ma richiede più preparazione (mascheratura) e pratica.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alla Finitura</div>
+</div>
+
+<!-- PAGE 6: CERA, IMPREGNANTI, TINTE -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Guida alla Finitura · Cera, impregnanti</span><span class="page-header-num">6</span></div>
+  <div class="page-content">
+    <div class="section-label">Altre finiture</div>
+    <div class="method-card">
+      <div class="method-name">Cera (cera d'api, cera carnauba)</div>
+      <div class="method-tags"><span class="tag tag-easy">Facile</span><span class="tag tag-indoor">Interni</span></div>
+      <p>Protezione naturale, bella lucentezza opaca. Adatta alle superfici di scorrimento delle dime (guide, slitte). Per i pezzi decorativi. Bassa resistenza a umidità e calore — non adatta ai piani cucina.</p>
+      <p><strong>Applicazione:</strong> strofina con un panno nel senso della fibra, lascia assorbire per 10–15 minuti, lucida con un panno pulito.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Impregnante (pigmentato o trasparente)</div>
+      <div class="method-tags"><span class="tag tag-easy">Facile</span><span class="tag tag-outdoor">Esterni e interni</span></div>
+      <p>Penetra nel legno e lascia il pigmento — mantiene la venatura e aggiunge una tonalità. Per uso esterno e interno. Il modo più semplice di cambiare colore senza coprire la venatura.</p>
+      <p><strong>Applicazione:</strong> pennello o spugna. Togli sempre l'eccesso — altrimenti restano aloni e segni di ripresa.</p>
+    </div>
+    <div class="method-card">
+      <div class="method-name">Tinta per legno (all'acqua o all'alcol)</div>
+      <div class="method-tags"><span class="tag tag-mid">Medio</span><span class="tag tag-indoor">Interni</span></div>
+      <p>Colora il legno senza coprire la venatura. La tinta all'acqua fa gonfiare le fibre — carteggia con P220 a legno asciutto. Quella all'alcol asciuga in fretta e fa gonfiare meno. Dopo la tinta aggiungi sempre uno strato protettivo (vernice o olio).</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Combinazioni di finiture</div>
+      <p>Tinta + vernice = colore con la massima protezione.<br>
+      Tinta + olio = colore con aspetto naturale.<br>
+      Olio + cera = il massimo della naturalezza, il minimo della protezione.<br>
+      Vernice PU = il massimo della protezione, aspetto meno naturale.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alla Finitura</div>
+</div>
+
+<!-- PAGE 7: SCELTA PER IL PROGETTO -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Guida alla Finitura · Scelta</span><span class="page-header-num">7</span></div>
+  <div class="page-content">
+    <h1>Quale finitura scegliere per il tuo progetto?</h1>
+    <div class="info-box">
+      <div class="info-box-title">Piano cucina / piano di lavoro</div>
+      <p>→ <strong>Olio-cera duro</strong> (Osmo 3032) oppure <strong>vernice PU</strong>. Serve resistenza ad acqua, calore e macchie. L'olio si ripara meglio (basta aggiungere uno strato); la vernice dura più a lungo.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Mobili per interni</div>
+      <p>→ <strong>Olio di lino</strong> oppure <strong>olio-cera duro</strong> per un aspetto naturale. <strong>Vernice acrilica</strong> per più protezione. Per i legni scuri (noce) l'olio da solo basta.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Mobili da giardino / parti per esterni</div>
+      <p>→ <strong>Olio di teak</strong> oppure <strong>impregnante con filtro UV</strong>. Da rinnovare ogni anno o ogni due estati. Senza strato protettivo il legno all'aperto ingrigisce in 1–2 anni.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Dime e attrezzi in officina</div>
+      <p>→ <strong>Cera</strong> sulle superfici di scorrimento (slitte, guide). <strong>Olio di lino</strong> su manici e prolunghe. Le dime di precisione non hanno bisogno di una bella superficie — hanno bisogno di scivolare.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Giocattoli di legno e oggetti per bambini</div>
+      <p>→ <strong>SOLO finiture atossiche</strong> — olio di lino, cera d'api o oli certificati per bambini. Niente vernici con solventi.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Pezzi decorativi</div>
+      <p>→ Tinta + vernice per colore e protezione. Oppure gommalacca per la massima profondità. Dipende dalle preferenze — opaco o lucido?</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alla Finitura</div>
+</div>
+
+<!-- PAGE 8: ERRORI -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Guida alla Finitura · Errori e rimedi</span><span class="page-header-num">8</span></div>
+  <div class="page-content">
+    <h1>Errori frequenti e come correggerli</h1>
+    <h2>Problemi con la vernice</h2>
+    <div class="method-card" style="margin-bottom:8pt;">
+      <div class="method-name" style="font-size:11pt;">Bolle d'aria nella vernice</div>
+      <p style="margin:0;font-size:10pt;color:#4A5259;"><strong>Causa:</strong> applicazione troppo veloce, oppure la vernice è stata agitata troppo.<br><strong>Rimedio:</strong> a vernice asciutta, passa leggermente la P320, poi un nuovo strato applicato più lentamente e con meno pressione.</p>
+    </div>
+    <div class="method-card" style="margin-bottom:8pt;">
+      <div class="method-name" style="font-size:11pt;">Polvere nella vernice</div>
+      <p style="margin:0;font-size:10pt;color:#4A5259;"><strong>Causa:</strong> l'officina non era abbastanza pulita. La polvere si è depositata mentre la vernice asciugava.<br><strong>Rimedio:</strong> a vernice asciutta, passa leggermente P320–P400, poi un nuovo strato in un ambiente più pulito o all'aperto.</p>
+    </div>
+    <div class="method-card" style="margin-bottom:8pt;">
+      <div class="method-name" style="font-size:11pt;">La vernice si scrosta</div>
+      <p style="margin:0;font-size:10pt;color:#4A5259;"><strong>Causa:</strong> il legno non era asciutto oppure era sporco (grasso, olio delle mani).<br><strong>Rimedio:</strong> carteggia fino al legno nudo, sgrassa con acetone, applica di nuovo.</p>
+    </div>
+    <h2>Problemi con l'olio</h2>
+    <div class="method-card" style="margin-bottom:8pt;">
+      <div class="method-name" style="font-size:11pt;">L'olio non asciuga / superficie appiccicosa</div>
+      <p style="margin:0;font-size:10pt;color:#4A5259;"><strong>Causa:</strong> strato troppo spesso, temperatura bassa oppure troppo olio in superficie.<br><strong>Rimedio:</strong> togli l'eccesso con un panno inumidito con acqua ragia minerale, lascia asciugare.</p>
+    </div>
+    <div class="tip-box" style="margin-top:12pt;">
+      <div class="tip-box-title">Regola generale</div>
+      <p>Il 90 % dei problemi di finitura nasce da tre cause: legno sporco o umido, strato troppo spesso, carteggiatura di preparazione insufficiente. Controlla queste tre cose e i risultati miglioreranno nettamente.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alla Finitura</div>
+</div>
+
+<!-- PAGE 9: STRATI E CARTEGGIATURA INTERMEDIA -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Guida alla Finitura · Strati</span><span class="page-header-num">9</span></div>
+  <div class="page-content">
+    <h1>Finitura a più strati — come si fa</h1>
+    <p>Uno strato solo non basta mai per una protezione completa. Ogni strato è sottile — più strati = protezione più forte e risultato più profondo.</p>
+    <h2>Carteggiatura intermedia</h2>
+    <p>Tra uno strato e l'altro di vernice o di olio-cera duro serve una leggera carteggiatura intermedia. Scopo: eliminare i granelli di polvere, le bolle d'aria e le irregolarità dell'applicazione — non togliere lo strato.</p>
+    <div class="info-box">
+      <div class="info-box-title">Carteggiatura intermedia — grana</div>
+      <p>Vernice all'acqua: P220 o P240<br>
+      Vernice PU: P220–P320<br>
+      Olio-cera duro: P220–P280<br>
+      Olio naturale: la carteggiatura intermedia non è necessaria</p>
+    </div>
+    <h2>Procedura tipica per i mobili (vernice)</h2>
+    <ol class="steps">
+      <li>Carteggiatura fino a P150, inumidire con la spugna, asciugatura, P180</li>
+      <li>1° strato di vernice — diluito al 10 % con acqua o con acqua ragia (dipende dal tipo)</li>
+      <li>Asciugatura (secondo le indicazioni del produttore), P220 — leggera, senza pressione</li>
+      <li>2° strato di vernice — consistenza normale</li>
+      <li>Asciugatura, carteggiatura intermedia con P240</li>
+      <li>3° strato di vernice — finale, sottile</li>
+      <li>A completa asciugatura (24–48 h): P320 oppure un velo di cera per la lucentezza finale</li>
+    </ol>
+    <div class="tip-box">
+      <div class="tip-box-title">Diluire il primo strato</div>
+      <p>Il primo strato diluito penetra meglio nel legno e fa da base. Uno strato meno denso = meno bolle, migliore aderenza per gli strati successivi.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alla Finitura</div>
+</div>
+
+<!-- PAGE 10: SICUREZZA + CONCLUSIONE -->
+<div class="page">
+  <div class="page-header"><span class="page-header-title">Guida alla Finitura · Sicurezza</span><span class="page-header-num">10</span></div>
+  <div class="page-content">
+    <h1>Sicurezza nell'uso dei prodotti chimici</h1>
+    <div class="warn-box">
+      <div class="warn-box-title">Panni con l'olio — rischio d'incendio</div>
+      <p>I panni imbevuti d'olio o di olio-cera duro possono incendiarsi spontaneamente se sono appallottolati. Sempre: stendili su una superficie piana, oppure mettili appallottolati in un contenitore con acqua dotato di coperchio. Quando sono completamente asciutti si possono buttare senza rischi.</p>
+    </div>
+    <div class="warn-box">
+      <div class="warn-box-title">Vernici e solventi</div>
+      <p>Lavora in un ambiente ben ventilato. Usa una mascherina con filtro per vapori organici. Nessuna fiamma libera nelle vicinanze.</p>
+    </div>
+    <div class="info-box" style="margin-top:14pt;">
+      <div class="info-box-title">Kit base per la finitura</div>
+      <p>• Carta abrasiva P120, P150, P180, P220<br>
+      • Tampone per la carta abrasiva<br>
+      • Panni di cotone puliti (non sintetici)<br>
+      • Un buon pennello sintetico (con un buon rapporto qualità-prezzo)<br>
+      • Olio-cera duro oppure olio di lino<br>
+      • Vernice acrilica per i lavori universali<br>
+      • Cera per le superfici di scorrimento delle dime</p>
+    </div>
+    <div class="closing" style="padding:20pt 0 0;">
+      <div class="closing-check">✓</div>
+      <div class="closing-title">Ora sai cosa fare.</div>
+      <p class="closing-p">Una finitura corretta trasforma un progetto qualunque in un progetto di cui andare fiero. In ogni progetto di Maestro delle Dime trovi indicata la finitura che consigliamo.</p>
+      <div class="closing-brand">Maestro delle Dime · 80 Progetti per Dime da Officina</div>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alla Finitura</div>
+</div>
+
+</body>
+</html>

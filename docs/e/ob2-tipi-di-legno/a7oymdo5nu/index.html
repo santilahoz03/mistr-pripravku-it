@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Tipi di Legno — Proprietà e Usi</title>
+<style>
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+
+/* ---- COVER ---- */
+.cover {
+  page-break-after: always;
+  background: #14181C;
+  width: 210mm;
+  height: 297mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30mm 25mm;
+}
+.cover-brand { font-size: 9pt; letter-spacing: .18em; text-transform: uppercase; color: #FFC21A; margin-bottom: 32pt; font-family: 'Courier New', monospace; }
+.cover-border { border: 2px solid #FFC21A; padding: 24pt 32pt; width: 100%; }
+.cover-title { font-size: 28pt; font-weight: 900; color: #FFC21A; letter-spacing: .05em; text-transform: uppercase; line-height: 1.1; margin: 0 0 12pt; }
+.cover-sub { font-size: 13pt; color: #A8B2BA; font-style: italic; margin: 0 0 20pt; }
+.cover-divider { width: 60pt; height: 2px; background: #FFC21A; margin: 20pt auto; }
+.cover-desc { font-size: 10pt; color: #A8B2BA; line-height: 1.6; }
+
+/* ---- PAGES ---- */
+.page {
+  page-break-after: always;
+  width: 210mm;
+  min-height: 297mm;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.page-last { page-break-after: avoid; }
+.page-header {
+  background: #14181C;
+  color: #FFC21A;
+  padding: 8pt 14pt;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+.page-header-title { font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; font-family: 'Courier New', monospace; }
+.page-header-num { font-size: 8pt; font-family: 'Courier New', monospace; }
+.page-content { padding: 14pt 16pt; flex: 1; }
+.page-footer { text-align: center; font-size: 7.5pt; color: #7A838A; padding: 6pt 14pt 10pt; font-family: 'Courier New', monospace; border-top: 1px solid #E1D9C8; }
+
+/* ---- TYPOGRAPHY ---- */
+h1 { font-size: 16pt; font-weight: 900; color: #14181C; margin: 0 0 14pt; }
+h2 { font-size: 13pt; font-weight: 700; color: #14181C; margin: 14pt 0 8pt; border-left: 4px solid #FFC21A; padding-left: 8pt; }
+h3 { font-size: 11pt; font-weight: 700; color: #5B9BFF; margin: 10pt 0 5pt; }
+p { font-size: 10.5pt; line-height: 1.65; color: #333A42; margin: 0 0 8pt; }
+ul { margin: 0 0 10pt 0; padding-left: 18pt; }
+ul li { font-size: 10.5pt; line-height: 1.6; color: #333A42; margin-bottom: 4pt; }
+
+/* ---- INFO BOX ---- */
+.info-box { background: #fff; border: 1px solid #E1D9C8; border-left: 4px solid #FFC21A; border-radius: 6pt; padding: 10pt 14pt; margin: 12pt 0; }
+.info-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #FFC21A; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+.info-box p { margin: 0; font-size: 10pt; }
+
+.tip-box { background: #EBF4FF; border: 1px solid #BDD8F5; border-left: 4px solid #5B9BFF; border-radius: 6pt; padding: 10pt 14pt; margin: 12pt 0; }
+.tip-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #5B9BFF; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+
+/* ---- WOOD CARD ---- */
+.wood-card { background: #fff; border: 1px solid #E1D9C8; border-radius: 8pt; padding: 12pt 14pt; margin: 10pt 0; }
+.wood-name { font-size: 13pt; font-weight: 900; color: #14181C; margin: 0 0 2pt; }
+.wood-latin { font-size: 9pt; color: #7A838A; font-style: italic; margin: 0 0 8pt; font-family: 'Courier New', monospace; }
+.wood-badges { display: flex; gap: 6pt; flex-wrap: wrap; margin-bottom: 8pt; }
+.badge { font-size: 8pt; font-weight: 700; padding: 3pt 7pt; border-radius: 4pt; letter-spacing: .06em; text-transform: uppercase; }
+.badge-hard { background: #14181C; color: #FFC21A; }
+.badge-soft { background: #E8EFF5; color: #4A5259; }
+.badge-medium { background: #FFF3CD; color: #8A6900; }
+.badge-price-low { background: #D4F7E0; color: #0A6B2E; }
+.badge-price-mid { background: #FFF3CD; color: #8A6900; }
+.badge-price-high { background: #FDECEA; color: #9B2020; }
+.wood-desc { font-size: 10pt; line-height: 1.6; color: #4A5259; margin: 0 0 8pt; }
+.wood-props { display: grid; grid-template-columns: 1fr 1fr; gap: 4pt 12pt; }
+.wood-prop { font-size: 9.5pt; color: #4A5259; }
+.wood-prop strong { color: #14181C; }
+
+/* ---- RATING BAR ---- */
+.rating-row { display: flex; align-items: center; gap: 6pt; margin: 3pt 0; }
+.rating-label { font-size: 8.5pt; color: #7A838A; width: 80pt; flex-shrink: 0; }
+.rating-bar { flex: 1; height: 7pt; background: #E1D9C8; border-radius: 4pt; overflow: hidden; }
+.rating-fill { height: 100%; border-radius: 4pt; background: #FFC21A; }
+.rating-fill.blue { background: #5B9BFF; }
+.rating-fill.green { background: #4CAF7D; }
+.rating-fill.red { background: #E05252; }
+.rating-num { font-size: 8.5pt; color: #7A838A; width: 20pt; text-align: right; flex-shrink: 0; }
+
+/* ---- TABLE ---- */
+.cmp-table { width: 100%; border-collapse: collapse; margin: 10pt 0; font-size: 9.5pt; }
+.cmp-table thead tr { background: #1B2126; }
+.cmp-table thead th { color: #FFC21A; padding: 7pt 8pt; text-align: left; font-size: 8pt; letter-spacing: .1em; text-transform: uppercase; font-family: 'Courier New', monospace; border-bottom: 2px solid #FFC21A; }
+.cmp-table tbody tr:nth-child(odd) { background: #F4EFE4; }
+.cmp-table tbody tr:nth-child(even) { background: #fff; }
+.cmp-table tbody td { padding: 7pt 8pt; border-bottom: 1px solid #E1D9C8; vertical-align: middle; }
+.cmp-table tbody td:first-child { font-weight: 700; }
+
+/* ---- CLOSING ---- */
+.closing { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 50pt 30pt; flex: 1; }
+.closing-check { font-size: 48pt; margin-bottom: 16pt; }
+.closing-title { font-size: 20pt; font-weight: 900; color: #14181C; margin: 0 0 16pt; }
+.closing-p { font-size: 11pt; color: #4A5259; line-height: 1.65; max-width: 320pt; margin: 0 auto 10pt; }
+.closing-brand { margin-top: 28pt; font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: #FFC21A; font-family: 'Courier New', monospace; }
+
+.section-label { font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; color: #5B9BFF; font-family: 'Courier New', monospace; font-weight: 700; margin: 0 0 8pt; border-bottom: 1px solid #E1D9C8; padding-bottom: 4pt; }
+</style>
+</head>
+<body>
+
+<!-- 2026-12-11 · Pedido: clon IT del OB2 CZ (guia de tipos de madera) (10 págs A4) · Temas: BRIEF-IT.md, HU entregables/discrepancias.md (punto 6), glosario jigs · Precios Kc→€ ×0,06017 -->
+<!-- ============ COPERTINA ============ -->
+<div class="cover">
+  <div class="cover-brand">Maestro delle Dime · Guida di riferimento</div>
+  <div class="cover-border">
+    <div class="cover-title">Tipi di<br>Legno</div>
+    <div class="cover-sub">Proprietà e Usi — panoramica pratica per l'officina di casa</div>
+    <div class="cover-divider"></div>
+    <div class="cover-desc">Quale legno comprare e per cosa? Durezza, prezzo, lavorabilità<br>e usi più comuni — tutto in un unico posto.</div>
+  </div>
+</div>
+
+<!-- ============ PAGINA 1: INTRODUZIONE ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Tipi di Legno — Proprietà e Usi</span>
+    <span class="page-header-num">1</span>
+  </div>
+  <div class="page-content">
+    <h1>Come leggere questa guida</h1>
+    <p>Ogni legno ha caratteristiche diverse — durezza, venatura, prezzo, lavorabilità. Scegliere male significa: utensili che perdono il filo, bordi sfilacciati o un prodotto che dopo un anno si deforma. Scegliere bene è metà del lavoro.</p>
+    <p>Questa guida è divisa in due parti:</p>
+    <ul>
+      <li><strong>Latifoglie</strong> (legno duro) — rovere, faggio, frassino, noce, ciliegio, carpino. Durevoli, belle, più costose.</li>
+      <li><strong>Conifere</strong> (legno tenero) — pino, abete rosso, abete bianco, larice. Più economiche, più leggere, più rapide da lavorare.</li>
+    </ul>
+    <p>Alla fine trovi una tabella comparativa e dei consigli su dove comprare il legno in Italia.</p>
+    <div class="info-box">
+      <div class="info-box-title">Come si misura la durezza?</div>
+      <p>Usiamo la scala di durezza Janka (Janka hardness test). Il risultato è in lbf (libbre-forza). Più alto è il numero, più è difficile piantare un chiodo nel legno o graffiarlo. Per l'officina di casa conta soprattutto la categoria: tenero / medio / duro.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Scala di umidità del legno</div>
+      <p><strong>Fresco:</strong> &gt;30 % di umidità — NON comprarlo per lavori di falegnameria, si ritira e si crepa.<br>
+      <strong>Stagionato all'aria:</strong> 15–20 % — standard in segheria; lascialo acclimatare in un ambiente riscaldato.<br>
+      <strong>Essiccato in essiccatoio:</strong> 8–12 % — ideale per mobili e lavori di precisione.<br>
+      <strong>Secco da ardere:</strong> &lt;20 % — da non usare in officina.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Tipi di Legno — Proprietà e Usi</div>
+</div>
+
+<!-- ============ PAGINA 2: ROVERE, FAGGIO ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Tipi di Legno · Latifoglie</span>
+    <span class="page-header-num">2</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Latifoglie — legno duro</div>
+    <div class="wood-card">
+      <div class="wood-name">Rovere — Farnia / Rovere Sessile</div>
+      <div class="wood-latin">Quercus robur / Quercus petraea</div>
+      <div class="wood-badges">
+        <span class="badge badge-hard">Duro</span>
+        <span class="badge badge-price-mid">Prezzo medio</span>
+      </div>
+      <p class="wood-desc">Tra i legni duri più usati in Italia. Venatura marcata, durevole, resistente ad acqua e insetti. Mobili, pavimenti, dime per carichi pesanti.</p>
+      <div class="rating-row"><span class="rating-label">Durezza</span><div class="rating-bar"><div class="rating-fill" style="width:78%"></div></div><span class="rating-num">1290</span></div>
+      <div class="rating-row"><span class="rating-label">Lavorabilità</span><div class="rating-bar"><div class="rating-fill blue" style="width:60%"></div></div><span class="rating-num">★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Durata</span><div class="rating-bar"><div class="rating-fill green" style="width:90%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Densità:</strong> 700 kg/m³</div>
+        <div class="wood-prop"><strong>Umidità:</strong> essiccato in essiccatoio</div>
+        <div class="wood-prop"><strong>Finitura:</strong> olio, vernice, cera</div>
+        <div class="wood-prop"><strong>Prezzo/m³:</strong> 720–1.080 €</div>
+      </div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-box-title">Consiglio pratico</div>
+      <p>Il rovere a contatto con acqua e ferro annerisce — non usare viti d'acciaio non protette, altrimenti ti ritrovi macchie nere. Meglio viteria in acciaio inox o zincata.</p>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Faggio</div>
+      <div class="wood-latin">Fagus sylvatica</div>
+      <div class="wood-badges">
+        <span class="badge badge-hard">Duro</span>
+        <span class="badge badge-price-low">Prezzo basso</span>
+      </div>
+      <p class="wood-desc">Il legno duro più accessibile. Grana omogenea, si lavora bene, accetta vernici e mordenti. Mobili, dime, giocattoli.</p>
+      <div class="rating-row"><span class="rating-label">Durezza</span><div class="rating-bar"><div class="rating-fill" style="width:72%"></div></div><span class="rating-num">1300</span></div>
+      <div class="rating-row"><span class="rating-label">Lavorabilità</span><div class="rating-bar"><div class="rating-fill blue" style="width:80%"></div></div><span class="rating-num">★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Durata</span><div class="rating-bar"><div class="rating-fill green" style="width:50%"></div></div><span class="rating-num">★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Densità:</strong> 720 kg/m³</div>
+        <div class="wood-prop"><strong>Umidità:</strong> essiccato in essiccatoio</div>
+        <div class="wood-prop"><strong>Finitura:</strong> vernice, olio, mordente</div>
+        <div class="wood-prop"><strong>Prezzo/m³:</strong> 420–720 €</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Tipi di Legno — Proprietà e Usi</div>
+</div>
+
+<!-- ============ PAGINA 3: FRASSINO, NOCE ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Tipi di Legno · Latifoglie</span>
+    <span class="page-header-num">3</span>
+  </div>
+  <div class="page-content">
+    <div class="wood-card">
+      <div class="wood-name">Frassino maggiore</div>
+      <div class="wood-latin">Fraxinus excelsior</div>
+      <div class="wood-badges">
+        <span class="badge badge-hard">Duro</span>
+        <span class="badge badge-price-mid">Prezzo medio</span>
+      </div>
+      <p class="wood-desc">Elastico e tenace. Colore chiaro tipico con venatura marcata. Ideale per utensili, manici, attrezzatura sportiva, dime soggette a urti e vibrazioni.</p>
+      <div class="rating-row"><span class="rating-label">Durezza</span><div class="rating-bar"><div class="rating-fill" style="width:80%"></div></div><span class="rating-num">1320</span></div>
+      <div class="rating-row"><span class="rating-label">Elasticità</span><div class="rating-bar"><div class="rating-fill blue" style="width:95%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Durata</span><div class="rating-bar"><div class="rating-fill green" style="width:60%"></div></div><span class="rating-num">★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Densità:</strong> 680 kg/m³</div>
+        <div class="wood-prop"><strong>Finitura:</strong> olio, vernice</div>
+        <div class="wood-prop"><strong>Prezzo/m³:</strong> 600–900 €</div>
+        <div class="wood-prop"><strong>Attenzione:</strong> sensibile all'umidità</div>
+      </div>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Noce comune</div>
+      <div class="wood-latin">Juglans regia</div>
+      <div class="wood-badges">
+        <span class="badge badge-hard">Duro</span>
+        <span class="badge badge-price-high">Costoso</span>
+      </div>
+      <p class="wood-desc">Legno bruno scuro con venatura elegante. Simbolo dei falegnami di alta gamma. Risultati splendidi, ma richiede pazienza nella lavorazione. Mobili di lusso, decorazioni.</p>
+      <div class="rating-row"><span class="rating-label">Durezza</span><div class="rating-bar"><div class="rating-fill" style="width:65%"></div></div><span class="rating-num">1010</span></div>
+      <div class="rating-row"><span class="rating-label">Lavorabilità</span><div class="rating-bar"><div class="rating-fill blue" style="width:70%"></div></div><span class="rating-num">★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Estetica</span><div class="rating-bar"><div class="rating-fill green" style="width:98%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Densità:</strong> 640 kg/m³</div>
+        <div class="wood-prop"><strong>Finitura:</strong> olio, cera</div>
+        <div class="wood-prop"><strong>Prezzo/m³:</strong> 1.200–2.700 €</div>
+        <div class="wood-prop"><strong>Consiglio:</strong> bello anche senza finitura</div>
+      </div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-box-title">Dove comprare il noce a meno?</div>
+      <p>Cerca presso segherie locali o negli annunci locali e su Subito — contadini e giardinieri ogni tanto abbattono dei noci e li vendono a una frazione del prezzo all'ingrosso. Richiede tempo, ma risparmi il 60–70 %.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Tipi di Legno — Proprietà e Usi</div>
+</div>
+
+<!-- ============ PAGINA 4: CILIEGIO, CARPINO ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Tipi di Legno · Latifoglie</span>
+    <span class="page-header-num">4</span>
+  </div>
+  <div class="page-content">
+    <div class="wood-card">
+      <div class="wood-name">Ciliegio selvatico</div>
+      <div class="wood-latin">Prunus avium</div>
+      <div class="wood-badges">
+        <span class="badge badge-medium">Semiduro</span>
+        <span class="badge badge-price-mid">Prezzo medio</span>
+      </div>
+      <p class="wood-desc">Colore bruno-rossastro che col tempo si approfondisce. Lavorazione piacevole, scheggiatura minima. Apprezzato per oggetti da cucina, piccoli oggetti, elementi decorativi.</p>
+      <div class="rating-row"><span class="rating-label">Durezza</span><div class="rating-bar"><div class="rating-fill" style="width:58%"></div></div><span class="rating-num">950</span></div>
+      <div class="rating-row"><span class="rating-label">Lavorabilità</span><div class="rating-bar"><div class="rating-fill blue" style="width:85%"></div></div><span class="rating-num">★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Estetica</span><div class="rating-bar"><div class="rating-fill green" style="width:88%"></div></div><span class="rating-num">★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Densità:</strong> 580 kg/m³</div>
+        <div class="wood-prop"><strong>Finitura:</strong> olio, cera</div>
+        <div class="wood-prop"><strong>Prezzo/m³:</strong> 720–1.200 €</div>
+        <div class="wood-prop"><strong>Adatto a:</strong> tornitura</div>
+      </div>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Carpino bianco</div>
+      <div class="wood-latin">Carpinus betulus</div>
+      <div class="wood-badges">
+        <span class="badge badge-hard">Molto duro</span>
+        <span class="badge badge-price-low">Prezzo basso</span>
+      </div>
+      <p class="wood-desc">Il legno più duro tra quelli nostrani. Colore da bianco a grigiastro, eccezionale resistenza all'usura. Per dime e guide che subiscono più sollecitazioni — slitte, superfici di scorrimento, guide.</p>
+      <div class="rating-row"><span class="rating-label">Durezza</span><div class="rating-bar"><div class="rating-fill" style="width:95%"></div></div><span class="rating-num">1680</span></div>
+      <div class="rating-row"><span class="rating-label">Lavorabilità</span><div class="rating-bar"><div class="rating-fill blue" style="width:40%"></div></div><span class="rating-num">★★</span></div>
+      <div class="rating-row"><span class="rating-label">Durata</span><div class="rating-bar"><div class="rating-fill green" style="width:92%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Densità:</strong> 790 kg/m³</div>
+        <div class="wood-prop"><strong>Finitura:</strong> olio, verniciatura</div>
+        <div class="wood-prop"><strong>Prezzo/m³:</strong> 360–540 €</div>
+        <div class="wood-prop"><strong>Nota:</strong> smussa in fretta gli utensili</div>
+      </div>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Carpino per le dime</div>
+      <p>Nei progetti di Maestro delle Dime il carpino è consigliato per le superfici di scorrimento delle slitte e per le guide. Costa poco e il legno si lubrifica con la cera d'api — poi scivola come sul ghiaccio.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Tipi di Legno — Proprietà e Usi</div>
+</div>
+
+<!-- ============ PAGINA 5: CONIFERE ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Tipi di Legno · Conifere</span>
+    <span class="page-header-num">5</span>
+  </div>
+  <div class="page-content">
+    <div class="section-label">Conifere — legno tenero</div>
+    <div class="wood-card">
+      <div class="wood-name">Pino silvestre</div>
+      <div class="wood-latin">Pinus sylvestris</div>
+      <div class="wood-badges">
+        <span class="badge badge-soft">Tenero</span>
+        <span class="badge badge-price-low">Economico</span>
+      </div>
+      <p class="wood-desc">Il segato più facile da trovare in ogni negozio di bricolage. Giallo chiaro con canali resiniferi. Si lavora in fretta, ma si graffia facilmente. Dime, casseforme, pezzi di prova.</p>
+      <div class="rating-row"><span class="rating-label">Durezza</span><div class="rating-bar"><div class="rating-fill" style="width:28%"></div></div><span class="rating-num">870</span></div>
+      <div class="rating-row"><span class="rating-label">Lavorabilità</span><div class="rating-bar"><div class="rating-fill blue" style="width:95%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Prezzo</span><div class="rating-bar"><div class="rating-fill green" style="width:98%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Densità:</strong> 530 kg/m³</div>
+        <div class="wood-prop"><strong>Finitura:</strong> impregnante, vernice</div>
+        <div class="wood-prop"><strong>Prezzo/m³:</strong> 150–300 €</div>
+        <div class="wood-prop"><strong>Attenzione:</strong> nodi, resina</div>
+      </div>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Abete rosso</div>
+      <div class="wood-latin">Picea abies</div>
+      <div class="wood-badges">
+        <span class="badge badge-soft">Tenero</span>
+        <span class="badge badge-price-low">Economico</span>
+      </div>
+      <p class="wood-desc">Legno bianco fine, venatura dritta, poca resina. Standard per l'edilizia. Per l'officina: parti interne delle dime, forme, pezzi provvisori. Non prende la vernice così bene come le latifoglie.</p>
+      <div class="rating-row"><span class="rating-label">Durezza</span><div class="rating-bar"><div class="rating-fill" style="width:22%"></div></div><span class="rating-num">480</span></div>
+      <div class="rating-row"><span class="rating-label">Lavorabilità</span><div class="rating-bar"><div class="rating-fill blue" style="width:95%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="rating-row"><span class="rating-label">Prezzo</span><div class="rating-bar"><div class="rating-fill green" style="width:98%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Densità:</strong> 470 kg/m³</div>
+        <div class="wood-prop"><strong>Finitura:</strong> vernice, impregnante</div>
+        <div class="wood-prop"><strong>Prezzo/m³:</strong> 120–270 €</div>
+        <div class="wood-prop"><strong>Adatto a:</strong> squadratura, piallatura</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Tipi di Legno — Proprietà e Usi</div>
+</div>
+
+<!-- ============ PAGINA 6: LARICE, COMPENSATO ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Tipi di Legno · Conifere e pannelli</span>
+    <span class="page-header-num">6</span>
+  </div>
+  <div class="page-content">
+    <div class="wood-card">
+      <div class="wood-name">Larice europeo</div>
+      <div class="wood-latin">Larix decidua</div>
+      <div class="wood-badges">
+        <span class="badge badge-medium">Semiduro</span>
+        <span class="badge badge-price-mid">Prezzo medio</span>
+      </div>
+      <p class="wood-desc">La conifera più resistente all'umidità. Colore rosso-arancio, grana fitta. Adatto anche a parti esterne delle dime, terrazze, finestre. Più duro del pino, ma sempre ben lavorabile.</p>
+      <div class="rating-row"><span class="rating-label">Durezza</span><div class="rating-bar"><div class="rating-fill" style="width:46%"></div></div><span class="rating-num">830</span></div>
+      <div class="rating-row"><span class="rating-label">Res. umidità</span><div class="rating-bar"><div class="rating-fill green" style="width:88%"></div></div><span class="rating-num">★★★★★</span></div>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Densità:</strong> 580 kg/m³</div>
+        <div class="wood-prop"><strong>Prezzo/m³:</strong> 300–540 €</div>
+      </div>
+    </div>
+    <div class="section-label" style="margin-top:14pt;">Pannelli</div>
+    <div class="wood-card">
+      <div class="wood-name">Compensato (Plywood)</div>
+      <div class="wood-badges">
+        <span class="badge badge-medium">Stabile</span>
+        <span class="badge badge-price-low">Economico</span>
+      </div>
+      <p class="wood-desc">Impiallacciature incollate a strati incrociati. Dimensionalmente stabile, non si crepa, regge l'umidità meglio del massello. Materiale di base per le dime — slitte, tavoli, sagome.</p>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Spessori:</strong> 4, 6, 9, 12, 18, 24 mm</div>
+        <div class="wood-prop"><strong>Qualità:</strong> BB/BB per l'officina</div>
+        <div class="wood-prop"><strong>Prezzo/m²:</strong> 18–54 € (12 mm)</div>
+        <div class="wood-prop"><strong>Colla:</strong> WBP = resistente all'acqua</div>
+      </div>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Pannello MDF</div>
+      <div class="wood-badges">
+        <span class="badge badge-medium">Omogeneo</span>
+        <span class="badge badge-price-low">Economico</span>
+      </div>
+      <p class="wood-desc">Fibra fine pressata con resina. Senza venatura — si fresa benissimo nei dettagli. Ma è pesante e sensibile all'umidità. Per sagome e inserti — non per le parti portanti delle dime.</p>
+      <div class="wood-props">
+        <div class="wood-prop"><strong>Spessori:</strong> 6, 9, 12, 16, 19 mm</div>
+        <div class="wood-prop"><strong>Prezzo/m²:</strong> 12–36 €</div>
+        <div class="wood-prop"><strong>Attenzione:</strong> si gonfia con l'umidità</div>
+        <div class="wood-prop"><strong>Fresatura:</strong> utensili affilati</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Tipi di Legno — Proprietà e Usi</div>
+</div>
+
+<!-- ============ PAGINA 7: TABELLA COMPARATIVA ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Tipi di Legno · Confronto</span>
+    <span class="page-header-num">7</span>
+  </div>
+  <div class="page-content">
+    <h1>Tabella comparativa</h1>
+    <table class="cmp-table">
+      <thead>
+        <tr>
+          <th>Legno</th>
+          <th>Durezza</th>
+          <th>Lavorab.</th>
+          <th>Res. umidità</th>
+          <th>Prezzo</th>
+          <th>Ideale per</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Rovere</td><td>★★★★</td><td>★★★</td><td>★★★★</td><td>Medio</td><td>Mobili, pavimenti</td></tr>
+        <tr><td>Faggio</td><td>★★★★</td><td>★★★★</td><td>★★★</td><td>Basso</td><td>Dime, giocattoli</td></tr>
+        <tr><td>Frassino</td><td>★★★★</td><td>★★★★</td><td>★★★</td><td>Medio</td><td>Manici, parti elastiche</td></tr>
+        <tr><td>Noce</td><td>★★★</td><td>★★★★</td><td>★★★★</td><td>Alto</td><td>Mobili di pregio</td></tr>
+        <tr><td>Ciliegio</td><td>★★★</td><td>★★★★</td><td>★★★</td><td>Medio</td><td>Piccoli oggetti</td></tr>
+        <tr><td>Carpino</td><td>★★★★★</td><td>★★</td><td>★★★★</td><td>Basso</td><td>Superfici di scorrimento</td></tr>
+        <tr><td>Pino</td><td>★★</td><td>★★★★★</td><td>★★</td><td>Molto basso</td><td>Dime, forme</td></tr>
+        <tr><td>Abete</td><td>★</td><td>★★★★★</td><td>★★</td><td>Molto basso</td><td>Pezzi di prova</td></tr>
+        <tr><td>Larice</td><td>★★★</td><td>★★★★</td><td>★★★★★</td><td>Medio</td><td>Parti esterne</td></tr>
+        <tr><td>Compensato</td><td>★★★</td><td>★★★★★</td><td>★★★</td><td>Basso</td><td>Slitte, sagome</td></tr>
+        <tr><td>MDF</td><td>★★</td><td>★★★★★</td><td>★</td><td>Molto basso</td><td>Sagome fresate</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Tipi di Legno — Proprietà e Usi</div>
+</div>
+
+<!-- ============ PAGINA 8: DOVE COMPRARE ============ -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Tipi di Legno · Acquisto</span>
+    <span class="page-header-num">8</span>
+  </div>
+  <div class="page-content">
+    <h1>Dove comprare il legno in Italia</h1>
+    <h2>Le opzioni più comuni</h2>
+    <div class="wood-card">
+      <div class="wood-name">Negozi di bricolage (Leroy Merlin, OBI, Brico io, Bricocenter)</div>
+      <p class="wood-desc" style="margin-bottom:0;">Pino e abete in vari profili, compensato, MDF. Adatto ai principianti — il legno è dritto e secco. Più caro che in segheria, ma comodo. Assortimento di latifoglie: minimo.</p>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Segherie e falegnamerie specializzate</div>
+      <p class="wood-desc" style="margin-bottom:0;">La migliore scelta di latifoglie. Prezzi migliori, possibilità di taglio su misura. Cerca nel raggio di 50 km — su Google «segheria + [provincia]». Molte segherie vendono anche online.</p>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Negozi online di legname</div>
+      <p class="wood-desc" style="margin-bottom:0;">Comodo, consegna a domicilio, umidità garantita. Adatto a ordini più piccoli. Prezzi paragonabili alla segheria o leggermente più alti.</p>
+    </div>
+    <div class="wood-card">
+      <div class="wood-name">Annunci locali e Subito</div>
+      <p class="wood-desc" style="margin-bottom:0;">Una fonte sorprendentemente buona — contadini, giardinieri, il lascito di un vicino. A volte veri affari (noce, ciliegio, legno da frutto). Fondamentale: misurare l'umidità prima di comprare.</p>
+    </div>
+    <div class="info-box" style="margin-top:14pt;">
+      <div class="info-box-title">Cosa tenere sempre in officina</div>
+      <p>• <strong>Misuratore di umidità per legno</strong> (~30–60 €) — non comprare alla cieca.<br>
+      • <strong>Scorta di base:</strong> 1–2 tavole di faggio da 40 mm, 2–3 tavole di pino da 20 mm, 1 pannello di compensato da 12 mm BB/BB.<br>
+      • <strong>Regola:</strong> lascia acclimatare il legno nuovo 2–4 settimane in officina prima di iniziare a lavorare.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Tipi di Legno — Proprietà e Usi</div>
+</div>
+
+<!-- ============ PAGINA DI CHIUSURA ============ -->
+<div class="page page-last">
+  <div class="page-header">
+    <span class="page-header-title">Tipi di Legno — Proprietà e Usi</span>
+    <span class="page-header-num">9</span>
+  </div>
+  <div class="page-content closing">
+    <div class="closing-check">✓</div>
+    <div class="closing-title">Ora sai cosa scegliere.</div>
+    <p class="closing-p">Il legno giusto è la base di ogni progetto. Ora hai il quadro completo — durezza, prezzo, dove comprare e a cosa serve ogni essenza.</p>
+    <p class="closing-p">I progetti di Maestro delle Dime ti dicono sempre quale legno usare. Questa guida ti aiuta a capire perché.</p>
+    <div class="closing-brand">Maestro delle Dime · 80 Progetti per Dime da Officina</div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Tipi di Legno — Proprietà e Usi</div>
+</div>
+
+</body>
+</html>

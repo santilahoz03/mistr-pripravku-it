@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Guida alle Prime Dime</title>
+<style>
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+
+.cover {
+  page-break-after: always;
+  background: #14181C;
+  width: 210mm; height: 297mm;
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center; text-align: center;
+  padding: 30mm 25mm;
+}
+.cover-brand { font-size: 9pt; letter-spacing: .18em; text-transform: uppercase; color: #FFC21A; margin-bottom: 32pt; font-family: 'Courier New', monospace; }
+.cover-border { border: 2px solid #FFC21A; padding: 24pt 32pt; width: 100%; }
+.cover-num { font-size: 72pt; font-weight: 900; color: #FFC21A; line-height: 1; margin: 0 0 4pt; }
+.cover-title { font-size: 22pt; font-weight: 900; color: #fff; letter-spacing: .04em; text-transform: uppercase; line-height: 1.1; margin: 0 0 12pt; }
+.cover-sub { font-size: 12pt; color: #A8B2BA; font-style: italic; margin: 0 0 20pt; }
+.cover-divider { width: 60pt; height: 2px; background: #FFC21A; margin: 20pt auto; }
+.cover-desc { font-size: 10pt; color: #A8B2BA; line-height: 1.6; }
+
+.page { page-break-after: always; width: 210mm; min-height: 297mm; padding: 0; display: flex; flex-direction: column; }
+.page-last { page-break-after: avoid; }
+.page-header { background: #14181C; color: #FFC21A; padding: 8pt 14pt; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0; }
+.page-header-title { font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; font-family: 'Courier New', monospace; }
+.page-header-num { font-size: 8pt; font-family: 'Courier New', monospace; }
+.page-content { padding: 14pt 16pt; flex: 1; }
+.page-footer { text-align: center; font-size: 7.5pt; color: #7A838A; padding: 6pt 14pt 10pt; font-family: 'Courier New', monospace; border-top: 1px solid #E1D9C8; }
+
+h1 { font-size: 16pt; font-weight: 900; color: #14181C; margin: 0 0 14pt; }
+p { font-size: 10.5pt; line-height: 1.65; color: #333A42; margin: 0 0 8pt; }
+ul { margin: 0 0 10pt 0; padding-left: 18pt; }
+ul li { font-size: 10.5pt; line-height: 1.6; color: #333A42; margin-bottom: 4pt; }
+
+.jig-card { background: #fff; border: 1px solid #E1D9C8; border-radius: 8pt; padding: 12pt 14pt; margin: 8pt 0; display: flex; gap: 10pt; align-items: flex-start; }
+.jig-num { font-size: 26pt; font-weight: 900; color: #FFC21A; line-height: 1; min-width: 36pt; text-align: center; padding-top: 2pt; }
+.jig-body { flex: 1; }
+.jig-name { font-size: 13pt; font-weight: 700; color: #14181C; margin: 0 0 2pt; }
+.jig-en { font-size: 8.5pt; color: #7A838A; font-family: 'Courier New', monospace; margin: 0 0 6pt; }
+.jig-desc { font-size: 10pt; line-height: 1.6; color: #4A5259; margin: 0 0 5pt; }
+.jig-tags { display: flex; gap: 5pt; flex-wrap: wrap; }
+.tag { font-size: 7.5pt; padding: 2pt 6pt; border-radius: 3pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.tag-easy { background: #D4F7E0; color: #0A6B2E; }
+.tag-mid { background: #FFF3CD; color: #8A6900; }
+.tag-time { background: #E8EFF5; color: #2C4A66; }
+.tag-mat { background: #F0E8FF; color: #5B2D8A; }
+
+.info-box { background: #fff; border: 1px solid #E1D9C8; border-left: 4px solid #FFC21A; border-radius: 6pt; padding: 10pt 14pt; margin: 12pt 0; }
+.info-box-title { font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #FFC21A; margin: 0 0 5pt; font-family: 'Courier New', monospace; }
+.info-box p { margin: 0; font-size: 10pt; }
+
+.closing { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 50pt 30pt; flex: 1; }
+.closing-check { font-size: 48pt; margin-bottom: 16pt; }
+.closing-title { font-size: 20pt; font-weight: 900; color: #14181C; margin: 0 0 16pt; }
+.closing-p { font-size: 11pt; color: #4A5259; line-height: 1.65; max-width: 320pt; margin: 0 auto 10pt; }
+.closing-brand { margin-top: 28pt; font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: #FFC21A; font-family: 'Courier New', monospace; }
+</style>
+</head>
+<body>
+
+<!-- 2026-12-11 · Pedido: clon IT del OB1 CZ (Top 10 para principiantes) (6 págs A4) · Temas: BRIEF-IT.md, HU entregables/discrepancias.md, glosario jigs -->
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-brand">Maestro delle Dime · Guida alle Prime Dime</div>
+  <div class="cover-border">
+    <div class="cover-num">10</div>
+    <div class="cover-title">Dime per<br>principianti</div>
+    <div class="cover-sub">Quali costruire per prime — e perché</div>
+    <div class="cover-divider"></div>
+    <div class="cover-desc">Inizia con le dime che migliorano subito la precisione.<br>In ordine dalla più semplice alla più impegnativa.</div>
+  </div>
+</div>
+
+<!-- PAGE 1: INTRODUZIONE -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Guida alle Prime Dime</span>
+    <span class="page-header-num">1</span>
+  </div>
+  <div class="page-content">
+    <h1>Perché iniziare dalle dime?</h1>
+    <p>Ogni falegname fa i primi pezzi senza dime — e ognuno si pente di non aver iniziato a costruirle prima. Una dima è un investimento una tantum di 2–4 ore che poi ti fa risparmiare tempo e aumenta la precisione in ogni progetto successivo.</p>
+    <p>Questo elenco è ordinato dalla dima più semplice a quella più impegnativa. Le dime 1–3 le fai in un pomeriggio, le 4–7 in un fine settimana, le 8–10 sono un po' più complesse, ma restano alla portata di un principiante.</p>
+    <div class="info-box">
+      <div class="info-box-title">Cosa ti serve prima di iniziare</div>
+      <p>Bastano: una sega circolare a mano o una sega circolare da banco, un trapano, un cacciavite, un metro a nastro e una squadra combinata. Nessun attrezzo esotico.</p>
+    </div>
+    <div class="info-box">
+      <div class="info-box-title">Come leggere le schede delle dime</div>
+      <p>Ogni scheda riporta: nome, equivalente inglese, descrizione, difficoltà (<span style="background:#D4F7E0;padding:1pt 5pt;border-radius:3pt;font-size:9pt;font-weight:700;color:#0A6B2E;">FACILE</span> / <span style="background:#FFF3CD;padding:1pt 5pt;border-radius:3pt;font-size:9pt;font-weight:700;color:#8A6900;">MEDIA</span>), tempo stimato e materiale.</p>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alle Prime Dime</div>
+</div>
+
+<!-- PAGE 2: #1–3 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Guida alle Prime Dime · Dime 1–3</span>
+    <span class="page-header-num">2</span>
+  </div>
+  <div class="page-content">
+    <div class="jig-card">
+      <div class="jig-num">1</div>
+      <div class="jig-body">
+        <div class="jig-name">Guida di taglio per sega circolare</div>
+        <div class="jig-en">Circular saw guide / track</div>
+        <p class="jig-desc">Una striscia dritta di compensato avvitata alla base. Guida la lama esattamente lungo la linea. Fine dei tagli imprecisi "a mano libera". La dima fondamentale numero uno.</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Facile</span>
+          <span class="tag tag-time">1–2 ore</span>
+          <span class="tag tag-mat">Compensato 12 mm</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">2</div>
+      <div class="jig-body">
+        <div class="jig-name">Fermo di lunghezza (stop block)</div>
+        <div class="jig-en">Stop block / length stop</div>
+        <p class="jig-desc">Un blocco di legno con una vite, da fissare alla guida o al banco. Ferma ogni pezzo alla stessa lunghezza senza rimisurare. Fa risparmiare decine di minuti in ogni progetto.</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Facile</span>
+          <span class="tag tag-time">30 minuti</span>
+          <span class="tag tag-mat">Faggio o pino</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">3</div>
+      <div class="jig-body">
+        <div class="jig-name">Blocco di foratura (dima per tasselli)</div>
+        <div class="jig-en">Doweling jig</div>
+        <p class="jig-desc">Un blocco con fori praticati per posizionare con precisione i tasselli. Senza non centri mai due fori esattamente uno di fronte all'altro. Con la dima ci metti pochi secondi.</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Facile</span>
+          <span class="tag tag-time">1–2 ore</span>
+          <span class="tag tag-mat">Faggio o carpino</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alle Prime Dime</div>
+</div>
+
+<!-- PAGE 3: #4–6 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Guida alle Prime Dime · Dime 4–6</span>
+    <span class="page-header-num">3</span>
+  </div>
+  <div class="page-content">
+    <div class="jig-card">
+      <div class="jig-num">4</div>
+      <div class="jig-body">
+        <div class="jig-name">Dima di serraggio ad angolo (corner clamp jig)</div>
+        <div class="jig-en">Corner clamping jig</div>
+        <p class="jig-desc">Tiene due pezzi a 90° senza una terza mano né cunei. Fondamentale quando incolli telai, cassetti e mobili. Semplice, rapida, efficace.</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Facile</span>
+          <span class="tag tag-time">1 ora</span>
+          <span class="tag tag-mat">Compensato 15 mm</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">5</div>
+      <div class="jig-body">
+        <div class="jig-name">Slitta per tagli trasversali (crosscut sled)</div>
+        <div class="jig-en">Crosscut sled</div>
+        <p class="jig-desc">Slitta per la sega circolare da banco che guida il pannello perpendicolarmente alla lama. La dima più importante per chiunque abbia una sega da banco. Precisione al decimo di millimetro.</p>
+        <div class="jig-tags">
+          <span class="tag tag-mid">Media</span>
+          <span class="tag tag-time">3–5 ore</span>
+          <span class="tag tag-mat">Compensato 12+18 mm</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">6</div>
+      <div class="jig-body">
+        <div class="jig-name">Blocco guida per scalpello</div>
+        <div class="jig-en">Chisel guide block</div>
+        <p class="jig-desc">Una dima di legno che tiene lo scalpello perpendicolare alla superficie o con un angolo impostato. Perfetta per i principianti: lo scalpello non può "scappare".</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Facile</span>
+          <span class="tag tag-time">45 minuti</span>
+          <span class="tag tag-mat">Faggio</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alle Prime Dime</div>
+</div>
+
+<!-- PAGE 4: #7–10 -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-header-title">Guida alle Prime Dime · Dime 7–10</span>
+    <span class="page-header-num">4</span>
+  </div>
+  <div class="page-content">
+    <div class="jig-card">
+      <div class="jig-num">7</div>
+      <div class="jig-body">
+        <div class="jig-name">Dima per tagli rastremati (taper jig)</div>
+        <div class="jig-en">Taper jig</div>
+        <p class="jig-desc">Dima regolabile che guida il pannello con un angolo sulla sega circolare da banco. Per gambe di tavoli, supporti, cunei. Senza di essa devi misurare e bloccare di nuovo ogni pezzo.</p>
+        <div class="jig-tags">
+          <span class="tag tag-mid">Media</span>
+          <span class="tag tag-time">2–3 ore</span>
+          <span class="tag tag-mat">Compensato + vite</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">8</div>
+      <div class="jig-body">
+        <div class="jig-name">Tavolo per fresatrice base</div>
+        <div class="jig-en">Basic router table</div>
+        <p class="jig-desc">Un piano in MDF con un foro per la fresatrice verticale, fissato al banco. Trasforma la fresatrice verticale a mano in una fresatrice da tavolo: il lavoro è più sicuro e più preciso. Un grande salto di qualità per l'officina.</p>
+        <div class="jig-tags">
+          <span class="tag tag-mid">Media</span>
+          <span class="tag tag-time">4–6 ore</span>
+          <span class="tag tag-mat">MDF 19 mm + guida in metallo</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">9</div>
+      <div class="jig-body">
+        <div class="jig-name">Dima per cerchi e archi</div>
+        <div class="jig-en">Circle jig / trammel</div>
+        <p class="jig-desc">Un braccio con perno per fresatrice verticale o seghetto alternativo. Fresa o taglia cerchi perfetti a partire da 10 cm. Semplice, ma apre un mondo di possibilità di design.</p>
+        <div class="jig-tags">
+          <span class="tag tag-easy">Facile</span>
+          <span class="tag tag-time">1 ora</span>
+          <span class="tag tag-mat">Compensato 9 mm</span>
+        </div>
+      </div>
+    </div>
+    <div class="jig-card">
+      <div class="jig-num">10</div>
+      <div class="jig-body">
+        <div class="jig-name">Slitta per spianare con la fresatrice (sled)</div>
+        <div class="jig-en">Router sled (flattening sled)</div>
+        <p class="jig-desc">Un telaio con la fresatrice verticale che passa sopra un pannello irregolare e lo livella al millimetro. Senza una pialla a spessore industriale è l'unico modo per spianare pannelli grandi.</p>
+        <div class="jig-tags">
+          <span class="tag tag-mid">Media</span>
+          <span class="tag tag-time">4–8 ore</span>
+          <span class="tag tag-mat">Compensato + profilo in alluminio</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alle Prime Dime</div>
+</div>
+
+<!-- PAGE 5: PERCORSO CONSIGLIATO -->
+<div class="page page-last">
+  <div class="page-header">
+    <span class="page-header-title">Guida alle Prime Dime · Percorso consigliato</span>
+    <span class="page-header-num">5</span>
+  </div>
+  <div class="page-content closing" style="padding: 20pt 20pt;">
+    <div class="closing-check">🛠</div>
+    <div class="closing-title">Da dove iniziare?</div>
+    <p class="closing-p">Se hai solo la sega circolare a mano: inizia con la <strong>#1 (guida di taglio)</strong> e la <strong>#2 (fermo di lunghezza)</strong>. In un pomeriggio hai tagli a misura precisi.</p>
+    <p class="closing-p">Se hai la sega circolare da banco: aggiungi per prima la <strong>#5 (slitta per tagli trasversali)</strong>. È in assoluto la dima più importante.</p>
+    <p class="closing-p">Se hai la fresatrice verticale: il <strong>#8 (tavolo per fresatrice)</strong> ha cambiato l'officina a un sacco di persone — da "giocattolo frustrante" a vero utensile.</p>
+    <div class="info-box" style="text-align:left; margin: 16pt 0;">
+      <div class="info-box-title">I progetti di Maestro delle Dime</div>
+      <p>Tutte le 10 dime di questo elenco le trovi nel pacchetto di 80 progetti con quote precise, distinte di taglio e foto di ogni passaggio. Basta stampare e costruire.</p>
+    </div>
+    <div class="closing-brand">Maestro delle Dime · 80 Progetti per Dime da Officina</div>
+  </div>
+  <div class="page-footer">Maestro delle Dime · Guida alle Prime Dime</div>
+</div>
+
+</body>
+</html>
